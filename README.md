@@ -1,6 +1,6 @@
-# 처음 만나는 Claude Duet: 업무를 먼저 챙기는 AI 에이전트 사용과 기술 이해
+# 처음 쓰는 클로드듀엣 AI: 업무를 먼저 챙기는 AI 에이전트 사용과 기술 이해
 
-![처음 만나는 Claude Duet 책 표지](assets/duet-book-cover.png)
+![처음 쓰는 클로드듀엣 AI 책 표지](assets/duet-book-cover.png)
 
 **저자 hae02y · 2026년 12월 31일 기준 · 비공식 한국어 안내서**
 
@@ -13,16 +13,16 @@ Claude Duet은 Anthropic이 업무를 선제적으로 준비하는 AI 에이전�
 - [전체 목차](TOC.md)
 - [공식 자료 대장](docs/SOURCE_LEDGER.md)
 - [공식 이미지 출처 대장](docs/IMAGE_LEDGER.md)
-- [처음 만나는 AI 에이전트 시리즈](SERIES.md)
+- [처음 쓰는 AI 에이전트 시리즈](SERIES.md)
 
 ## 함께 읽는 책
 
 | 책 | 주요 주제 |
 |---|---|
 | [처음 쓰는 피클 AI: 개인 에이전트 사용 매뉴얼](https://wikidocs.net/book/21970) | 일상과 업무를 돕는 개인 에이전트 |
-| [처음 만나는 Muse: 개인 AI 에이전트 사용과 기술 이해](https://wikidocs.net/book/22782) | 생활형 에이전트의 연결 및 기술 구조 |
-| [처음 만나는 Claude Duet](https://wikidocs.net/book/22855) | 업무를 먼저 챙기는 에이전트 사용과 기술 이해 |
-| [처음 만나는 네이버 Bird](https://wikidocs.net/book/22856) | 네이버 서비스 기반 AI 일상 에이전트 |
+| [처음 쓰는 뮤즈 AI: 개인 AI 에이전트 사용과 기술 이해](https://wikidocs.net/book/22782) | 생활형 에이전트의 연결 및 기술 구조 |
+| [처음 쓰는 클로드듀엣 AI](https://wikidocs.net/book/22855) | 업무를 먼저 챙기는 에이전트 사용과 기술 이해 |
+| [처음 쓰는 버드 AI](https://wikidocs.net/book/22856) | 네이버 서비스 기반 AI 일상 에이전트 |
 
 책과 AI 도구에 관한 이야기를 나눌 [독자 카카오톡 오픈채팅방](https://open.kakao.com/o/glN01iXi)
 

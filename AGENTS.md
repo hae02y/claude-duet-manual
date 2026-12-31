@@ -1,6 +1,6 @@
 # Claude Duet 콘텐츠 작업 지침
 
-이 폴더는 위키독스와 GitHub에 게시하는 독립권 「처음 만나는 Claude Duet: 업무를 먼저 챙기는 AI 에이전트 사용과 기술 이해」의 Markdown 편집 원본이다.
+이 폴더는 위키독스와 GitHub에 게시하는 독립권 「처음 쓰는 클로드듀엣 AI: 업무를 먼저 챙기는 AI 에이전트 사용과 기술 이해」의 Markdown 편집 원본이다.
 
 1. README와 TOC, `docs/WRITING_GUIDE.md`, `docs/SOURCE_LEDGER.md`, `docs/IMAGE_LEDGER.md`를 먼저 읽는다.
 2. 모든 최신 주장은 공식 자료·기준일과 실제 제공 조건을 대조한다. 계정에서 직접 확인하지 않은 기능을 성공 사례로 기술하지 않는다.
